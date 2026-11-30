@@ -6,11 +6,7 @@ The plug-in has been tested with FileMaker 2024, 2025, and 2026 (versions 21.x, 
 
 ## Downloads
 
-You can [download the MacOS plugin directly here](blob/main/Binairy/VBZS_fmplugin_macOS.zip), it's codesigned and notarized. 
-
-To download [the Windows version please use this link](blob/main/Binairy/VBZS_fmx64_Windows.zip), codesigned.
-
-For Ubuntu separate versions for each architecture are available [one for Ubuntu 24.04 AMD/Intel](blob/main/Binairy/VBZS_ubuntu_amd64.zip) and [the other for Ubuntu 24.04 ARM64](blob/main/Binairy/VBZS_ubuntu_arm64.zip) 
+You can [downloads are found here](Binairy) (codesigned and notarized)
 
 The current version is 0.9.5.0
 

@@ -12,7 +12,7 @@ To download [the Windows version please use this link](Binairy/VBZS_fmx64.zip?ra
 
 For Ubuntu separate versions for each architecture are available [one for Ubuntu 24.04 AMD/Intel](Binairy/VBZS_amd64_fmx.zip?raw=1) and [the other for Ubuntu 24.04 ARM64](Binairy/VBZS_arm64_fmx.zip?raw=1) 
 
-The current version is 0.9.5.0
+The current version is 1.0.0.1
 
 
 ## Check your download

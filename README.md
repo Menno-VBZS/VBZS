@@ -17,7 +17,7 @@ The current version is 0.9.5.0
 
 ## Check your download
 
-Please use [the checksums provided in this file: SHA256SUMS](Binairy/SHA256SUMS) to check  any of the downloads, by placing the downloaded plugin and the [SHA256SUMS](Binairy/SHA256SUMS) in the same directory 
+Please use [the checksums provided in this file: SHA256SUMS](Binairy/SHA256SUMS?raw=1) to check  any of the downloads, by placing the downloaded plugin and the [SHA256SUMS](Binairy/SHA256SUMS?raw=1) in the same directory 
 
 and run a terminal/commandline with: ```sha256sum -c --ignore-missing SHA256SUMS``` 
 

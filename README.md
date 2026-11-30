@@ -10,7 +10,7 @@ You can [download the MacOS plugin directly here](Binairy/VBZS_fmplugin.zip?raw=
 
 To download [the Windows version please use this link](Binairy/VBZS_fmx64.zip?raw=1), codesigned.
 
-For Ubuntu separate versions for each architecture are available [one for Ubuntu 24.04 AMD/Intel](Binairy/VBZS_amd64.zip?raw=1) and [the other for Ubuntu 24.04 ARM64](Binairy/VBZS_arm64.zip?raw=1) 
+For Ubuntu separate versions for each architecture are available [one for Ubuntu 24.04 AMD/Intel](Binairy/VBZS_amd64_fmx.zip?raw=1) and [the other for Ubuntu 24.04 ARM64](Binairy/VBZS_arm64_fmx.zip?raw=1) 
 
 The current version is 0.9.5.0
 
